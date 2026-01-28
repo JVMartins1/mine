@@ -1,0 +1,21 @@
+[00:11:04] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[00:11:05] [ServerMain/INFO]: Loaded 1470 recipes
+[00:11:05] [ServerMain/INFO]: Loaded 1584 advancements
+[00:11:06] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[00:11:06] [Server thread/INFO]: Loading properties
+[00:11:06] [Server thread/INFO]: Default game type: SURVIVAL
+[00:11:06] [Server thread/INFO]: Generating keypair
+[00:11:06] [Server thread/INFO]: Starting Minecraft server on *:25565
+[00:11:06] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[00:11:06] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[00:11:06] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[00:11:06] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[00:11:06] [Server thread/INFO]: Preparing level "world"
+[00:11:06] [Server thread/INFO]: Loading 0 persistent chunks...
+[00:11:06] [Server thread/INFO]: Preparing spawn area: 100%
+[00:11:06] [Server thread/INFO]: Time elapsed: 12 ms
+[00:11:06] [Server thread/INFO]: Done (0.250s)! For help, type "help"
+[00:11:15] [Server thread/INFO]: Jv[/25.57.30.9:44962] logged in with entity id 192 at (652.3285158759355, 63.0, -67.31536368159765)
+[00:11:15] [Server thread/INFO]: Jv joined the game
+[00:11:30] [Server thread/INFO]: Jv lost connection: Disconnected
+[00:11:30] [Server thread/INFO]: Jv left the game
